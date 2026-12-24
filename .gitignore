@@ -1,0 +1,34 @@
+# Build output
+build/
+*.dSYM/
+
+# Xcode and Swift Package Manager
+DerivedData/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+
+# Python (Tools/catalog.py)
+__pycache__/
+*.pyc
+.venv/
+
+# Signing and secrets
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
